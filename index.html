@@ -63,6 +63,8 @@ summary i{width:12px;height:12px;border:solid var(--navy);border-width:0 3px 3px
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,84px);align-items:start}
 table{width:100%;border-collapse:collapse;margin-top:24px}td,th{text-align:left;padding:14px 0;border-bottom:1px solid var(--line);font-weight:400}td{text-align:right;font-weight:700;font-size:21px}
 .short{background:#fff}.short>div{padding:22px 0;border-bottom:1px solid var(--line)}.short>div:first-child{padding-top:0}.short p{margin:8px 0}.short b{font-size:21px}
+.bund>div+div{display:flex;flex-direction:column;align-items:flex-start;align-self:stretch}.bund ul+p{margin-bottom:22px}.bund .btn{margin-top:auto}
+#tuition .btn{margin-top:24px}.short a{display:block;width:fit-content;margin-top:4px;padding:10px 0;font-weight:700;color:var(--navy);text-underline-offset:4px}
 .adm{background:var(--band);color:#fff}.adm h2+p{color:var(--bs)}
 .adm ol{padding-left:24px;margin:26px 0;font-size:19px}.adm li{padding:7px 0}.adm li::marker{color:var(--lite);font-weight:700}
 .adm dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 20px}.adm dt{color:var(--bs)}.adm dd{margin:0;font-weight:600}
@@ -156,12 +158,12 @@ summary{grid-template-columns:60px minmax(0,1fr) 24px;gap:4px 16px}summary>svg{w
 <div><b>Publish</b><a class="clip" style="grid-column:span 4" href="#youtube"><strong>YouTube Growth</strong>Scripts, thumbnails, analytics</a></div></div></section>
 
 <section id="bundles" class="bund"><div><h2>Take courses together and save</h2><p>Bundles cost less than paying for each course separately.</p></div>
-<div><h3>Creator Bundle</h3><span class="p">Rs 16,000</span><ul><li>AI Video Creator</li><li>YouTube and Social Media Growth</li></ul><p><b>Saves Rs 2,000.</b> Separately: Rs 18,000</p></div>
-<div><h3>Career Bundle</h3><span class="p">Rs 15,000</span><ul><li>AI for Everyone</li><li>Graphic Design with AI</li><li>Freelancing with AI</li></ul><p><b>Saves Rs 3,000.</b> Separately: Rs 18,000</p></div></section>
+<div><h3>Creator Bundle</h3><span class="p">Rs 16,000</span><ul><li>AI Video Creator</li><li>YouTube and Social Media Growth</li></ul><p><b>Saves Rs 2,000.</b> Separately: Rs 18,000</p><a class="btn" href="#admission" data-pick="Creator Bundle">Ask about this bundle</a></div>
+<div><h3>Career Bundle</h3><span class="p">Rs 15,000</span><ul><li>AI for Everyone</li><li>Graphic Design with AI</li><li>Freelancing with AI</li></ul><p><b>Saves Rs 3,000.</b> Separately: Rs 18,000</p><a class="btn" href="#admission" data-pick="Career Bundle">Ask about this bundle</a></div></section>
 
 <section id="tuition" class="two"><div><h2>School tuition</h2><p>Regular coaching for school students. Fees are per month.</p>
-<table><tbody><tr><th scope="row">Class 1 to 5</th><td>Rs 1,500</td></tr><tr><th scope="row">Class 6 to 8</th><td>Rs 2,000</td></tr><tr><th scope="row">Class 9 and 10</th><td>Rs 2,500</td></tr></tbody></table></div>
-<div class="short"><div><h3>Matric crash course</h3><p>Six weeks of exam preparation in February and March.</p><b>Rs 5,000 to 6,000</b></div><div><h3>Sunday workshop</h3><p>One practical topic in three hours, for people who are busy all week.</p><b>Rs 1,500 to 2,500</b></div></div></section>
+<table><tbody><tr><th scope="row">Class 1 to 5</th><td>Rs 1,500</td></tr><tr><th scope="row">Class 6 to 8</th><td>Rs 2,000</td></tr><tr><th scope="row">Class 9 and 10</th><td>Rs 2,500</td></tr></tbody></table><a class="btn" href="#admission" data-pick="School tuition">Ask about tuition</a></div>
+<div class="short"><div><h3>Matric crash course</h3><p>Six weeks of exam preparation in February and March.</p><b>Rs 5,000 to 6,000</b><a href="#admission" data-pick="Matric crash course">Ask about the crash course</a></div><div><h3>Sunday workshop</h3><p>One practical topic in three hours, for people who are busy all week.</p><b>Rs 1,500 to 2,500</b><a href="#admission" data-pick="Sunday workshop">Ask about the workshop</a></div></div></section>
 
 <section id="admission" class="adm two"><div><h2>Ask about admission</h2><p>Batches start one after another, so message us for the next date or a free demo class.</p>
 <ol><li>Choose a course and fill in the form.</li><li>Your message opens in WhatsApp, ready to send.</li><li>We reply with the start date, timing and how to pay.</li></ol>
