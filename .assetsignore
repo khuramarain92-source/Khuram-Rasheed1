@@ -1,0 +1,13 @@
+# Not part of the website: these files stay in the repo but are never published
+.git
+.github
+.wrangler
+node_modules
+.DS_Store
+.npmrc
+.env*
+.dev.vars*
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md

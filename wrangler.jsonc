@@ -1,0 +1,13 @@
+// Cloudflare Workers settings for the Smart Learner Academy site.
+// The site is plain static files in the repo root; .assetsignore keeps
+// everything that is not part of the website (git data, config, README) unpublished.
+{
+  "name": "smart-learner-academy",
+  "compatibility_date": "2026-12-17",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  }
+}
