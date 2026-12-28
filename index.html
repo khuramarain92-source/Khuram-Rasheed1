@@ -184,10 +184,13 @@ summary{grid-template-columns:60px minmax(0,1fr) 24px;gap:4px 16px}summary>svg{w
 {const $=i=>document.getElementById(i),q=s=>[...document.querySelectorAll(s)];
 const show=f=>{q('.chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));q('.course').forEach(c=>c.hidden=f!=='all'&&c.dataset.cat!==f)};
 q('.chips button').forEach(b=>b.onclick=()=>show(b.dataset.f));
-const link=()=>{const n=$('who').value.trim(),m=$('msg').value.trim();$('send').href='https://wa.me/923362842803?text='+encodeURIComponent(`Assalam o Alaikum${n?', my name is '+n:''}. ${$('want').value==='demo'?'I want to book a free demo class for':'I want to ask about'}: ${$('course').value}. Best time: ${$('slot').value}.${m?'\n'+m:''}`)};
+const soon=q('.soon [data-pick]').map(a=>a.dataset.pick);
+const link=()=>{const n=$('who').value.trim(),m=$('msg').value.trim(),c=$('course').value,s=soon.includes(c);
+$('want').querySelector('[value=demo]').disabled=s;if(s&&$('want').value==='demo')$('want').value='ask';
+$('send').href='https://wa.me/923362842803?text='+encodeURIComponent(`Assalam o Alaikum${n?', my name is '+n:''}. ${s?'Please tell me when admission opens for':$('want').value==='demo'?'I want to book a free demo class for':'I want to ask about'}: ${c}. Best time: ${$('slot').value}.${m?'\n'+m:''}`)};
 $('ask').addEventListener('input',link);$('ask').addEventListener('change',link);$('ask').onsubmit=e=>{e.preventDefault();link();$('send').click()};
 $('send').addEventListener('click',e=>{link();if(!$('who').reportValidity())e.preventDefault()});
-q('[data-want]').forEach(a=>a.addEventListener('click',()=>{$('want').value=a.dataset.want;$('want').dispatchEvent(new Event('input',{bubbles:true}))}));
+q('[data-want]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.want==='demo'&&soon.includes($('course').value))$('course').selectedIndex=0;$('want').value=a.dataset.want;$('want').dispatchEvent(new Event('input',{bubbles:true}))}));
 q('[data-pick]').forEach(a=>a.addEventListener('click',()=>{$('course').value=a.dataset.pick;$('course').dispatchEvent(new Event('input',{bubbles:true}))}));
 const open=()=>{const d=/^#[\w-]+$/.test(location.hash)&&document.querySelector(location.hash);if(d&&d.matches('.course')){show('all');d.open=true;d.scrollIntoView()}};
 addEventListener('hashchange',open);q('.clip').forEach(a=>a.addEventListener('click',()=>setTimeout(open)));open();link()}
