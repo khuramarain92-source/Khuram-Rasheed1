@@ -79,7 +79,7 @@ nav a:hover::after{transform:scaleX(1)}
 .hero>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(20px,4vw,56px);align-items:center}
 .pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:6px 16px 6px 6px;border-radius:99px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);font-weight:600;font-size:15px;color:var(--hs);animation:rise .7s var(--out) calc(var(--intro) + .05s) backwards}
 .pill b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:14px}
-.hero h1{text-shadow:0 0 34px #6f8cffaa}
+.hero h1{text-shadow:0 0 34px #6f8cffaa}.hero h1 .hl{color:var(--g2)}
 .hero h1 .w{display:inline-block;animation:word .9s var(--spring) calc(var(--intro) + .15s + var(--i)*.07s) backwards}
 .hero p{font-size:20px;margin:20px 0 30px;color:var(--hs);animation:rise .8s var(--out) calc(var(--intro) + .6s) backwards}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
@@ -282,10 +282,10 @@ footer h4{margin:0 0 10px;color:var(--navy);font:700 18px "Source Serif 4",Georg
 <div class="intro" aria-hidden="true"><div><b class="lg"></b><span>Smart Learner Academy</span></div><i></i></div>
 <script>{const l=document.querySelector('.intro .lg'),i=document.querySelector('.brand img');if(l&&i)l.replaceWith(i.cloneNode())}</script>
 <main id="top">
-<section class="hero dark"><div><div><span class="pill"><b aria-hidden="true">★</b>Free demo class · Certificate included</span>
-<h1><span class="w" style="--i:0">Computer</span> <span class="w" style="--i:1">and</span> <span class="w" style="--i:2">media</span> <span class="w" style="--i:3">courses,</span> <span class="w" style="--i:4">taught</span> <span class="w" style="--i:5">with</span> <span class="w" style="--i:6">AI</span></h1>
-<p>Learn video editing, graphic design, YouTube and everyday computer work, and use AI tools in every course. School tuition for Class 1 to 10 is here too.</p>
-<div class="acts"><a class="btn g" style="--i:0" href="#courses">See courses and fees</a><a class="btn o" style="--i:1" href="https://wa.me/923362842803">WhatsApp 0336 2842803</a></div></div>
+<section class="hero dark"><div><div><span class="pill"><b aria-hidden="true">★</b>Skills today, a stronger future tomorrow</span>
+<h1><span class="w" style="--i:0">Anyone</span> <span class="w" style="--i:1">can</span> <span class="w" style="--i:2">sell</span> <span class="w" style="--i:3">a</span> <span class="w" style="--i:4">course&nbsp;—</span> <span class="hl"><span class="w" style="--i:5">we</span> <span class="w" style="--i:6">build</span> <span class="w" style="--i:7">skills</span></span></h1>
+<p>Practical computer, media and AI skills for students, professionals and parents who want more than a certificate. Plus school tuition for Class 1 to 10.</p>
+<div class="acts"><a class="btn g" style="--i:0" href="#courses">Find your skill</a><a class="btn o" style="--i:1" href="https://wa.me/923362842803">WhatsApp 0336 2842803</a></div></div>
 <div class="vis"><svg class="arcs" viewBox="0 0 660 500" aria-hidden="true"><path pathLength="1" style="--i:0" d="M-30 330A360 360 0 0 1 690 330" stroke="#fff" opacity=".16"/><path pathLength="1" style="--i:1" d="M5 330A325 325 0 0 1 655 330" stroke="var(--lite)" opacity=".55"/><path pathLength="1" style="--i:2" d="M38 330A292 292 0 0 1 622 330" stroke="var(--gold)"/></svg>
 <svg class="art" viewBox="0 0 660 500" role="img" aria-label="A video editing screen wearing a graduation cap, with a camera and a phone on a tripod">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--s4)"/><stop offset="1" stop-color="var(--lite)"/></linearGradient><linearGradient id="mt" x2="0" y2="1"><stop stop-color="var(--z1)"/><stop offset="1" stop-color="var(--z2)"/></linearGradient><clipPath id="v"><rect x="106" y="112" width="284" height="166" rx="4"/></clipPath></defs>
