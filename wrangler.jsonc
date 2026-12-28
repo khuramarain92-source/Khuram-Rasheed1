@@ -9,5 +9,10 @@
   },
   "assets": {
     "directory": "."
-  }
+  },
+  // Both were already on by default; set here so builds stop warning about them.
+  "workers_dev": true,
+  "preview_urls": true,
+  // Needed by `wrangler preview`, the command Cloudflare runs for branch (PR) builds.
+  "previews": {}
 }
