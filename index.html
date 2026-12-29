@@ -289,7 +289,7 @@ footer h4{margin:0 0 10px;color:var(--navy);font:700 18px "Source Serif 4",Georg
 @media(min-width:1420px){
 .hero{--m:calc((100vw - 1200px)/2);--bw:min(210px,calc(2*(var(--m) - 40px) - 30px));--s:calc((var(--bw) + 30px)/2)}
 .hero>div:not(.aibot){left:var(--s)}
-.hero>div.aibot{display:block;position:absolute;z-index:3;width:var(--bw);left:calc(var(--m) - var(--s));bottom:calc(clamp(120px,15vw,210px)*.855);pointer-events:none}
+.hero>div.aibot{display:block;position:absolute;z-index:3;width:var(--bw);left:max(10px,calc(var(--m) - var(--s) - 40px));bottom:calc(clamp(120px,15vw,210px)*.855);pointer-events:none}
 .aibot .fall{animation:botdrop 1.3s calc(var(--intro) + .6s) backwards}
 .aibot::after{animation:botshadow 1.3s calc(var(--intro) + .6s) backwards}
 .aibot .ring{animation:botring .9s ease-out calc(var(--intro) + 1.28s) both}
@@ -305,7 +305,7 @@ footer h4{margin:0 0 10px;color:var(--navy);font:700 18px "Source Serif 4",Georg
 @keyframes botshadow{0%{opacity:0;scale:.25}52%{opacity:1;scale:1.15}68%{scale:.8}82%{scale:1.05}100%{scale:1}}
 @keyframes botring{0%{opacity:0;scale:.4}10%{opacity:1}100%{opacity:0;scale:1.9 1.6}}
 @keyframes botwave{0%{rotate:0deg}5%{rotate:-13deg}11%{rotate:12deg}17%{rotate:-13deg}23%{rotate:12deg}29%{rotate:-7deg}34%,100%{rotate:0deg}}
-@keyframes botsway{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+@keyframes botsway{0%,100%{rotate:0deg}25%{rotate:-1.6deg}75%{rotate:1.6deg}}
 @media(prefers-reduced-motion:reduce){.fx *,.aibot .fall,.aibot .bb,.aibot .hand,.aibot .ring,.aibot::after{animation:none!important}}
 .trainer{background:linear-gradient(180deg,var(--paper),#fdf0d2)}
 .tcard{position:relative;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(26px,4.4vw,56px);border-radius:32px;background:#fff;box-shadow:0 34px 70px -34px #0311524d,0 0 0 1px #f0c36d66}
