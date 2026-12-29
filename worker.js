@@ -5,10 +5,11 @@
 // the admission form posts to /api/lead, and the enquiry is forwarded to the
 // academy's WhatsApp through CallMeBot (https://www.callmebot.com).
 //
-// Settings, in the Cloudflare dashboard (Worker > Settings > Variables and Secrets):
-//   CALLMEBOT_APIKEY  secret: the key CallMeBot sent to the academy's WhatsApp
-//   CALLMEBOT_PHONE   variable in wrangler.jsonc: the WhatsApp number that
-//                     activated CallMeBot and receives the enquiries
+// Settings, as secrets in the Cloudflare dashboard (Worker > Settings >
+// Variables and Secrets), so they never appear in this public repo:
+//   CALLMEBOT_PHONE   the WhatsApp number that activated CallMeBot and receives
+//                     the enquiries, with country code, e.g. +923001234567
+//   CALLMEBOT_APIKEY  the key CallMeBot sent to that WhatsApp number
 //   CALLMEBOT_URL     optional, only for local testing against a mock server
 
 const COURSES = [
@@ -97,7 +98,7 @@ async function lead(request, env, url) {
   }
 
   if (!env.CALLMEBOT_APIKEY || !env.CALLMEBOT_PHONE) {
-    console.error('CallMeBot is not set up: add the CALLMEBOT_APIKEY secret');
+    console.error('CallMeBot is not set up: add the CALLMEBOT_PHONE and CALLMEBOT_APIKEY secrets');
     return json({ ok: false, error: 'not_configured' }, 503);
   }
 

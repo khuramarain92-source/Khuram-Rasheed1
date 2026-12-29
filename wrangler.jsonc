@@ -15,11 +15,9 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
-  // The WhatsApp number that activated CallMeBot and receives form enquiries.
-  // The CallMeBot key itself is a secret, set in the Cloudflare dashboard.
-  "vars": {
-    "CALLMEBOT_PHONE": "+923362842803"
-  },
+  // Form enquiries go to WhatsApp through CallMeBot. The receiving number and
+  // its CallMeBot key are both secrets (CALLMEBOT_PHONE, CALLMEBOT_APIKEY),
+  // set in the Cloudflare dashboard, so neither is in this public repo.
   // At most 5 form messages a minute from one visitor (per Cloudflare location).
   "ratelimits": [
     {
